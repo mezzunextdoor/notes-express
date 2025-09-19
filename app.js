@@ -21,7 +21,7 @@ app.use(express.static(path.join(__dirname, 'public'))); // 정적파일
  const nextId = () => (notes.length ? Math.max(...notes.map(n => n.id)) + 1 : 1);
 
  // 4) 라우트
-app.get('/', (req, res) => {
+app.get('/', (req, res) => { 
  res.render('home', { title: '홈', notesCount: notes.length });
  });
  app.get('/notes', (req, res) => {
@@ -29,7 +29,7 @@ app.get('/', (req, res) => {
  });
  app.get('/notes/new', (req, res) => {
  res.render('notes/new', { title: '새 메모' });
- });
+ }); 
 
  app.post('/notes', (req, res) => {
   const { title, body } = req.body;
