@@ -3,7 +3,7 @@ const express = require('express');
  const morgan = require('morgan');
  const app = express();
  const PORT = process.env.PORT || 3000;
-
+ 
  // 1) 뷰 엔진설정
 app.set('view engine', 'ejs');
  app.set('views', path.join(__dirname, 'views'));
